@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Белый слон</string>
+    <string name="image_desc">Фон ресторана</string>
+    <string name="restaurant_name">Белый слон</string>
+    <string name="restaurant_address">Пермь, Пермский край, ул. 25 Октября, 40 А</string>
+    <string name="personal_data_title">Укажите персональные данные :</string>
+    <string name="fio_label">Фамилия, Имя, Отчество :</string>
+    <string name="phone_label">Телефон :</string>
+    <string name="address_label">Адрес доставки :</string>
+    <string name="order_button">Оформить заказ</string>
+</resources>
